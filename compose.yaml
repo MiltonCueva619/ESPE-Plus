@@ -4,10 +4,10 @@ services:
     restart: unless-stopped
     environment:
       - POSTGRES_DB=espe_plus_db
-      - POSTGRES_PASSWORD=paulo
-      - POSTGRES_USER=espe.123
+      - POSTGRES_PASSWORD=espe.123
+      - POSTGRES_USER=paulo
     ports:
-      - '5432:5432'
+      - '55433:5432'
     volumes:
       - pgdata:/data/postgres
 

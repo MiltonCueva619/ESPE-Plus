@@ -9,4 +9,15 @@ public interface ESPEPlusAIService {
             Usa menos de 120 caracteres
             """)
     String generateGreeting(@V("platform") String platform);
+
+    @UserMessage("""
+            Genera un resumen ejecutivo de inventario tecnologico para ESPE-Tech.
+            Total de equipos analizados: {{totalEquipos}}.
+            Categorias reportadas: {{categorias}}.
+            Usa menos de 180 caracteres y tono profesional.
+            """)
+    String generateInventorySummary(
+            @V("totalEquipos") long totalEquipos,
+            @V("categorias") String categorias
+    );
 }
